@@ -75,10 +75,11 @@
     </td>
   </tr>
   <tr>
-    <td width="200" align="center"><b>Object Following Robot</b><br><sub>Arduino · in progress</sub></td>
+    <td width="200" align="center"><b><a href="https://github.com/rmfnxm92/Object-Following-Robot">Object Following Robot</a></b><br><sub>Arduino · auto lift</sub></td>
     <td>
-      Mobile robot that measures the distance to an object with three ultrasonic sensors and drives forward, backward or stops to follow it.<br>
-      <sub>Arduino UNO · L298N DC motor drive · FSM driving states · on/off switch for following · wiring and testing</sub>
+      Mobile robot that follows a person or object at 20 cm, finds a load behind it and lifts it automatically. In the dark it follows a phone flashlight.<br>
+      <b>My part: circuit design, mechatronics layout and overall control.</b><br>
+      <sub>Arduino UNO · distance PID with hysteresis · 3 ultrasonic, ToF and 3 light sensors · lift FSM with limit switches · team project</sub>
     </td>
   </tr>
   <tr>
