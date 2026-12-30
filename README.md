@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://sites.google.com/view/kit-ssc"><img src="https://img.shields.io/badge/Lab-AIAS%20Lab-005C94?style=for-the-badge&logo=googlesites&logoColor=white" /></a>
-  <a href="https://github.com/AkimaraYouki/perseverance"><img src="https://img.shields.io/badge/Project-PERSEVERANCE-00A3DF?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/rmfnxm92/perseverance"><img src="https://img.shields.io/badge/Project-PERSEVERANCE-00A3DF?style=for-the-badge&logo=github&logoColor=white" /></a>
 </div>
 
 <br>
@@ -57,7 +57,7 @@
 <table>
   <tr>
     <td width="70" align="center"><b>2026</b></td>
-    <td><b><a href="https://github.com/AkimaraYouki/perseverance/blob/main/docs/presentations/2026-11_KSMPE_capstone_Mun/KSMPE_poster_Mun.pdf">Locomotion Control of a Two Wheel-Legged Robot</a></b> — Capstone Design, KSMPE Autumn Conference, Jeju<br><sub><b>In Joo Mun</b> (presenter), Su Ho Park, Jung Woo Sohn · 한국기계가공학회 추계학술대회 캡스톤 디자인 발표 (2026.11) · <a href="https://github.com/AkimaraYouki/perseverance/blob/main/docs/presentations/2026-11_KSMPE_capstone_Mun/KSMPE_capstone_slides_Mun.pptx">Slides</a></sub></td>
+    <td><b><a href="https://github.com/rmfnxm92/perseverance/blob/main/docs/presentations/2026-11_KSMPE_capstone_Mun/KSMPE_poster_Mun.pdf">Locomotion Control of a Two Wheel-Legged Robot</a></b> — Capstone Design, KSMPE Autumn Conference, Jeju<br><sub><b>In Joo Mun</b> (presenter), Su Ho Park, Jung Woo Sohn · 한국기계가공학회 추계학술대회 캡스톤 디자인 발표 (2026.11) · <a href="https://github.com/rmfnxm92/perseverance/blob/main/docs/presentations/2026-11_KSMPE_capstone_Mun/KSMPE_capstone_slides_Mun.pptx">Slides</a></sub></td>
   </tr>
 </table>
 
@@ -67,7 +67,7 @@
 
 <table>
   <tr>
-    <td width="200" align="center"><b><a href="https://github.com/AkimaraYouki/perseverance">PERSEVERANCE</a></b><br><sub>wheeled-biped robot</sub></td>
+    <td width="200" align="center"><b><a href="https://github.com/rmfnxm92/perseverance">PERSEVERANCE</a></b><br><sub>wheeled-biped robot</sub></td>
     <td>
       4.17 kg wheeled-biped robot with four-bar legs. It balances on two wheels with gain-scheduled LQR + virtual model control and jumps over steps.<br>
       <b>My part: capstone design presentation at the KSMPE Autumn Conference (poster and slides).</b><br>
