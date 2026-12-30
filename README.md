@@ -1,78 +1,134 @@
-# Hi, I'm Injoo Mun 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005C94,100:00A3DF&height=230&section=header&text=Injoo%20Mun&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=AIAS%20Lab%20%40%20Kumoh%20National%20Institute%20of%20Technology&descSize=18&descColor=E6F4FB&descAlignY=55" width="100%" />
+</div>
 
-### Mechanical Engineering Student | Robotics & Control Systems
+<div align="center">
+  <a href="https://sites.google.com/view/kit-ssc"><img src="https://img.shields.io/badge/Lab-AIAS%20Lab-005C94?style=for-the-badge&logo=googlesites&logoColor=white" /></a>
+  <a href="https://github.com/AkimaraYouki/perseverance"><img src="https://img.shields.io/badge/Project-PERSEVERANCE-00A3DF?style=for-the-badge&logo=github&logoColor=white" /></a>
+</div>
 
-안녕하세요. 국립금오공과대학교에서 스마트모빌리티를 전공하고 있는 문인주입니다.
+<br>
 
-로봇의 움직임을 이해하고, 센서와 액추에이터를 활용하여 실제 시스템을 제어하는 분야에 관심이 있습니다.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00A3DF&center=true&vCenter=true&multiline=true&repeat=false&width=900&height=80&lines=Robot+Control+%C2%B7+Dynamics+%C2%B7+Embedded+Robotics;From+physical+principles+to+real-world+robot+control" />
+</div>
 
----
+<br>
 
-## 🎓 About Me
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/kit_logo_dark.png" />
+    <img src="assets/kit_logo_light.png" alt="Kumoh National Institute of Technology" width="360" />
+  </picture>
+</div>
 
-- 🏫 **University:** Kumoh National Institute of Technology
-- 📚 **Major:** Smart Mobility Engineering
-- 🔬 **Research:** Undergraduate Research Student
-- ⚙️ **Interests:** Robotics, Control Systems, Embedded Systems
+<br>
 
-## 🚀 Projects & Activities
+## 🧬 About
 
-### 01. Object Following Robot
+<table>
+  <tr>
+    <td width="160"><b>🧪 Lab</b></td>
+    <td>
+      <b>Undergraduate Research Student</b> · <a href="https://sites.google.com/view/kit-ssc">AI &amp; Autonomous System Lab. (AIAS Lab)</a><br>
+      <sub>Advisor: Prof. Jung Woo Sohn</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🎓 Education</b></td>
+    <td>
+      Smart Mobility Engineering, School of Mechanical Engineering<br>
+      Kumoh National Institute of Technology (KIT)
+    </td>
+  </tr>
+  <tr>
+    <td><b>📚 Studying</b></td>
+    <td>
+      Control theory (PID, feedback, state-space) · Robot dynamics (kinematics, equations of motion)<br>
+      Embedded systems (sensor interfaces, actuator control) · Mobile and bipedal robots
+    </td>
+  </tr>
+</table>
 
-**Arduino-Based Object Following Robot — In Progress**
+<br>
 
-초음파 센서를 이용해 객체와의 거리를 측정하고, 측정 결과에 따라 로봇의 주행 상태를 결정하는 시스템을 제작하고 있습니다.
+## 🎤 Conference Presentations
 
-**My Work**
-- 초음파 센서 3개를 활용한 거리 감지 구성
-- Arduino UNO와 L298N 기반 DC 모터 구동 실습
-- 객체와의 거리에 따른 전진·후진·정지 로직 작성
-- FSM(Finite State Machine)을 활용한 주행 상태 구성
-- 센서 및 모터 배선 연결과 동작 테스트
-- 스위치를 이용한 객체 추종 기능 ON/OFF 구현
+<table>
+  <tr>
+    <td width="70" align="center"><b>2026</b></td>
+    <td><b><a href="https://github.com/AkimaraYouki/perseverance/blob/main/docs/presentations/2026-11_KSMPE_capstone_Mun/KSMPE_poster_Mun.pdf">Locomotion Control of a Two Wheel-Legged Robot</a></b> — Capstone Design, KSMPE Autumn Conference, Jeju<br><sub><b>In Joo Mun</b> (presenter), Su Ho Park, Jung Woo Sohn · 한국기계가공학회 추계학술대회 캡스톤 디자인 발표 (2026.11) · <a href="https://github.com/AkimaraYouki/perseverance/blob/main/docs/presentations/2026-11_KSMPE_capstone_Mun/KSMPE_capstone_slides_Mun.pptx">Slides</a></sub></td>
+  </tr>
+</table>
 
-### 02. Arduino Sensor & Actuator Experiments
+<br>
 
-**Embedded System Practice**
+## 🤖 Projects
 
-다양한 센서와 액추에이터를 Arduino에 연결하고, 입력 데이터에 따른 출력 제어를 실습했습니다.
+<table>
+  <tr>
+    <td width="200" align="center"><b><a href="https://github.com/AkimaraYouki/perseverance">PERSEVERANCE</a></b><br><sub>wheeled-biped robot</sub></td>
+    <td>
+      4.17 kg wheeled-biped robot with four-bar legs. It balances on two wheels with gain-scheduled LQR + virtual model control and jumps over steps.<br>
+      <b>My part: capstone design presentation at the KSMPE Autumn Conference (poster and slides).</b><br>
+      <sub>ROS 2 Jazzy · Jetson Orin Nano · CubeMars AK actuators · Isaac Lab · robot developed by <a href="https://github.com/AkimaraYouki">@AkimaraYouki</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center"><b>Object Following Robot</b><br><sub>Arduino · in progress</sub></td>
+    <td>
+      Mobile robot that measures the distance to an object with three ultrasonic sensors and drives forward, backward or stops to follow it.<br>
+      <sub>Arduino UNO · L298N DC motor drive · FSM driving states · on/off switch for following · wiring and testing</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center"><b>Parking Gate Control</b><br><sub>Arduino · FSM</sub></td>
+    <td>
+      Automatic parking gate that detects a car with an ultrasonic sensor, opens a servo-driven barrier and shows its state with red and green LEDs.<br>
+      <sub>FSM state transitions · 1-second hold after the car passes</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center"><b>Sensor &amp; Actuator Practice</b><br><sub>embedded systems</sub></td>
+    <td>
+      Input and output control experiments with common Arduino sensors and motors.<br>
+      <sub>MPU6050 (acceleration, roll / pitch / yaw) · ultrasonic · TCRT5000 infrared · sound sensor · DC motor · servo motor</sub>
+    </td>
+  </tr>
+</table>
 
-- **MPU6050:** 가속도 및 자세각(Roll, Pitch, Yaw) 측정 실습
-- **Ultrasonic Sensor:** 거리 측정 및 조건 기반 제어
-- **TCRT5000:** 적외선 반사 신호 측정
-- **Sound Sensor:** 소리 감지 기반 동작 제어
-- **DC Motor:** L298N 모터 드라이버를 이용한 구동
-- **Servo Motor:** 각도 제어 및 간단한 자동화 동작
+<br>
 
-### 03. Parking Gate Control Using FSM
+## 🛠️ Tech Stack
 
-**Arduino-Based Automatic Parking Gate**
+<div align="center">
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sensors%20%26%20Actuators-005C94?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/FSM%20Control-00A3DF?style=for-the-badge&logoColor=white" />
+</div>
 
-초음파 센서로 차량을 감지하고 서보모터와 LED를 제어하는 주차장 차단기 예제를 구현했습니다.
+<br>
 
-- 차량 감지 거리 조건 설정
-- FSM을 이용한 차단기 상태 전환
-- 서보모터를 활용한 차단기 개폐
-- 적색·녹색 LED를 통한 상태 표시
-- 차량 통과 후 1초 유지 조건 구현
+## 🔍 Research Interests
 
-## 📚 Currently Studying
+<div align="center">
+  <img src="https://img.shields.io/badge/Robot%20Control-005C94?style=for-the-badge&logo=probot&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Dynamics-00A3DF?style=for-the-badge&logo=probot&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Control%20Theory-005C94?style=for-the-badge&logo=probot&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Embedded%20Robotics-00A3DF?style=for-the-badge&logo=probot&logoColor=white&labelColor=0D1117" />
+</div>
 
-- **Control Theory:** PID, Feedback Control, State-Space Models
-- **Robot Dynamics:** Kinematics, Dynamics, Equations of Motion
-- **Embedded Systems:** Sensor Interfaces, Actuator Control
-- **Robotics:** Mobile Robots, Bipedal Robot Control
+<br>
 
-## 🎯 Research Interests
+## 📊 GitHub Stats
 
-**From Physical Principles to Real-World Robot Control**
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=rmfnxm92&hide_border=true&background=0D1117&ring=005C94&fire=00A3DF&currStreakLabel=00A3DF&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" />
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=rmfnxm92&hide_border=true&background=FFFFFF&ring=005C94&fire=00A3DF&currStreakLabel=005C94&sideNums=1F2328&currStreakNum=1F2328&sideLabels=57606A&dates=57606A&stroke=D0D7DE" width="700" />
+  </picture>
+</div>
 
-단순히 로봇을 동작시키는 것에 그치지 않고, 움직임의 물리적 원리를 이해하고 수학적 모델을 통해 제어 방법을 설명할 수 있는 엔지니어를 목표로 하고 있습니다.
+<br>
 
-관심 분야는 다음과 같습니다.
-
-`Robot Control` · `Dynamics` · `Control Theory` · `Embedded Robotics`
-
----
-
-*Learning robotics through theory, experiments, and implementation.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005C94,100:00A3DF&height=120&section=footer" width="100%" />
