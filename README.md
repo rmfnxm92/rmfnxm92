@@ -38,7 +38,7 @@
     <td><b>🎓 Education</b></td>
     <td>
       Smart Mobility Engineering, School of Mechanical Engineering<br>
-      Kumoh National Institute of Technology (KIT)
+      Kumoh National Institute of Technology (KIT) · <b>GPA 3.82 / 4.5</b>
     </td>
   </tr>
   <tr>
